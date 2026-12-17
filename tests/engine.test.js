@@ -1,4 +1,4 @@
-// 실행: node --test tests/
+// 실행: node --test tests/engine.test.js  (Node 22에서 `node --test tests/`는 폴더를 모듈로 읽으려다 「Cannot find module」로 실패한다)
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("fs");
